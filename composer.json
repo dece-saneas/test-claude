@@ -1,0 +1,14 @@
+{
+    "name": "dece-saneas/test-claude",
+    "description": "Test project for Claude capabilities",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "authors": [
+        {
+            "name": "Denny C.",
+            "email": "dece.saneas@gmail.com"
+        }
+    ]
+}
