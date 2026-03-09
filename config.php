@@ -12,5 +12,12 @@ return [
         'port' => 3306,
         'user' => 'root',
         'password' => '',
+        'database' => 'test_claude_db',
+        'charset' => 'utf8mb4',
+        'timezone' => '+00:00',
+    ],
+    'cache' => [
+        'driver' => 'file',
+        'ttl' => 3600,
     ],
 ];
